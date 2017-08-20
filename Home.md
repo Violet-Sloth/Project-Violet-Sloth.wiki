@@ -11,50 +11,50 @@ Sat 8/19/17
 
 These are some possible skills to implement in this Alexa app:  
 
-
--**Word of the Day**
-	-Hear the word
-	-Hear the word in a sentence
-	-Ask for the word of the day for a given date  
+   
+-**Word of the Day**   
+	-Hear the word   
+	-Hear the word in a sentence   
+	-Ask for the word of the day for a given date     
  
-
+   
 	
--**Random word**
-	-Return from a list of words
-	-Offer an example of the word in a sentence   
+-**Random word**   
+	-Return from a list of words   
+	-Offer an example of the word in a sentence      
 
-	
+   	
 
--**Spelling:** 
-	-Ask how to spell a word
-	-Quiz game on spelling x number of words   
+-**Spelling:**   
+	-Ask how to spell a word   
+	-Quiz game on spelling x number of words     
  
+   
 
+-**Common phrases**   
+	-Ask to learn common phrases such as ‘help’, ‘hello’, how are you’, etc.     
+   
 
--**Common phrases**
-	-Ask to learn common phrases such as ‘help’, ‘hello’, how are you’, etc.   
+-**Cards**   
+	-Create cards for the Alexa app containing the text spoken by Alexa.   
+	-Could also include an image of the TLO logo     
+   
 
+-**Multiple language support for non-English speakers**   
+   
 
--**Cards**
-	-Create cards for the Alexa app containing the text spoken by Alexa.
-	-Could also include an image of the TLO logo    
-
-
--**Multiple language support for non-English speakers**
-
-
-Initially, we can just do one or two popular learning languages, such as Arabic or Spanish, and go from there.
-
-It’s probably best to just implement Word of the Day, and Cards at first.
-
+Initially, we can just do one or two popular learning languages, such as Arabic or Spanish, and go from there.  
+   
+It’s probably best to just implement Word of the Day, and Cards at first.   
+   
 
 ## AWS Lambda 
-We should use AWS Lambda so that we don’t have to use a web server.  
-
+We should use AWS Lambda so that we don’t have to use a web server.    
+   
 Lambda functions can be written in Node.js, Java, Python, or C#  
-
+   
 It seems as a group we are leaning towards Python. There are much more Java and Node.js libraries and resources, however.  
-
+   
 Here are some useful Python tools I have found:  
    
 **Flask-Ask**   
