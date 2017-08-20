@@ -1,18 +1,12 @@
-# Welcome to the Project-Violet-Sloth wiki!      
+# Welcome to the Project-Violet-Sloth wiki!   
+  ![our mascot](http://imgur.com/C5eNyvo)
+
+  
+Sunday August 20 '17  
+  
+Possible skills to implement in our Alexa app:   
    
-*** 
-
-## Initial ideas! 
-
-
-Sat 8/19/17  
-
-
-
-These are some possible skills to implement in this Alexa app:  
-
-   
--**Word of the Day**   
+-Word of the Day  
 	-Hear the word   
 	-Hear the word in a sentence   
 	-Ask for the word of the day for a given date     
