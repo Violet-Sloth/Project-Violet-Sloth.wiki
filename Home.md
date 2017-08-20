@@ -1,8 +1,8 @@
 # Welcome to the Project-Violet-Sloth wiki!   
-  ![our mascot](http://imgur.com/C5eNyvo)
+  ![our mascot](http://i.imgur.com/C5eNyvo.jpg)
 
   
-Sunday August 20 '17  
+Sun, Aug 20 '17  
   
 Possible skills to implement in our Alexa app:   
    
