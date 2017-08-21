@@ -31,7 +31,8 @@ Possible skills to implement in our Alexa app:
 
 -**Cards**   
 	-Create cards for the Alexa app containing the text spoken by Alexa.   
-	-Could also include an image of the TLO logo     
+	-Could also include an image of the TLO logo    
+ 
    
 
 -**Multiple language support for non-English speakers**   
@@ -98,3 +99,15 @@ Sound URL for WOTD - word ( Replace ‘01023’ with ‘00001’-’01395’) ((
 Sound URL for WOTD - phrase ( Replace ‘01024’ with ‘00001’-’01395’) ((Nearly 4 years worth!))    
 <http://wotd.transparent.com/spanish/level-1/sentence/SPAxx_WOTD_01024.mp3>   
 
+## Reference for Card Creation:  
+   
+<https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/providing-home-cards-for-the-amazon-alexa-app>  
+  
+  
+## Testing!  
+   
+I have an echo dot we can do testing with, or we can use <https://echosim.io/>   
+   
+## Certification!    
+    
+In order to submit to the Alexa skill store, this checklist should be used:    <https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/alexa-skills-kit-submission-checklist#submission-checklist>   
