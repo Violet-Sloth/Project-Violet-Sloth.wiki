@@ -10,7 +10,6 @@ Violet Sloth 10/12/17
 	Potential Methods:
 	* Count backwards?
 	* Use UTC
-	* GetSpecificDate
 
 * For Sarah: Add a Sentence intent + Slots
        * Word of the day intent + Slots
