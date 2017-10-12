@@ -1,29 +1,29 @@
-# Welcome to the Project-Violet-Sloth wiki!   
+ # Welcome to the Project-Violet-Sloth wiki!   
   ![our mascot](http://i.imgur.com/C5eNyvo.jpg)
 
 Violet Sloth 10/12/17
 
--isActive variable is not currently a boolean
+* isActive variable is not currently a boolean
 	Decision: Switch to a 0 or 1 instead
 
--Should we include get previous days? 
+* Should we include get previous days? 
 	Potential Methods:
-	-Count backwards?
-	-Use UTC
-	-GetSpecificDate
+	* Count backwards?
+	* Use UTC
+	* GetSpecificDate
 
--For Sarah: Add a Sentence intent + Slots
-       Word of the day intent + Slots
-       Create getLanguageChoice intent for original LanguageChoice Slot value
-       Make new dynamo to store values: UniqueUser
+* For Sarah: Add a Sentence intent + Slots
+       * Word of the day intent + Slots
+       * Create getLanguageChoice intent for original LanguageChoice Slot value
+       * Make new dynamo to store values: UniqueUser
 
--New Lambda setup: Create a Master lambda functions, and upload zip files of lambda functions as libraries
+* New Lambda setup: Create a Master lambda functions, and upload zip files of lambda functions as libraries
 
--Turn on Travis so builds merge automatically
+* Turn on Travis so builds merge automatically
 
--Ron's dream goal: Demo four different users with different language preferences (on same account)
+* Ron's dream goal: Demo four different users with different language preferences (on same account)
 
-Ron's advice of the day: "Just make it work dammit"
+```Ron's advice of the day: "Just make it work dammit"```
 
 
   
